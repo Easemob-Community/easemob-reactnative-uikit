@@ -10,15 +10,15 @@
 
 ### 实现功能
 
-| 功能 | Android | iOS | 说明 |
-|------|---------|-----|------|
-| 初始化 CallKit | ✅ | ✅ | 初始化 CallKit SDK |
-| 账号密码登录 | ✅ | ✅ | ChatClient 登录 |
-| 发起音频通话 | ✅ | ✅ | 1v1 语音通话 |
-| 发起视频通话 | ✅ | ✅ | 1v1 视频通话 |
-| 接听/拒绝通话 | ✅ | ✅ | 来电处理（原生 UI）|
-| 通话事件监听 | ✅ | ✅ | 原生事件通过 NativeEventEmitter 转发到 JS |
-| 结束通话 | ✅ | ✅ | 挂断通话 |
+| 功能           | Android | iOS | 说明                                      |
+| -------------- | ------- | --- | ----------------------------------------- |
+| 初始化 CallKit | ✅      | ✅  | 初始化 CallKit SDK                        |
+| 账号密码登录   | ✅      | ✅  | ChatClient 登录                           |
+| 发起音频通话   | ✅      | ✅  | 1v1 语音通话                              |
+| 发起视频通话   | ✅      | ✅  | 1v1 视频通话                              |
+| 接听/拒绝通话  | ✅      | ✅  | 来电处理（原生 UI）                       |
+| 通话事件监听   | ✅      | ✅  | 原生事件通过 NativeEventEmitter 转发到 JS |
+| 结束通话       | ✅      | ✅  | 挂断通话                                  |
 
 ---
 
@@ -57,7 +57,7 @@ cd ios && pod install && cd ..
 修改 `App.tsx` 中的 App Key：
 
 ```typescript
-const appKey = 'your-org#your-app';  // 替换为你的 App Key
+const appKey = 'your-org#your-app'; // 替换为你的 App Key
 ```
 
 ### 5. 运行
@@ -164,7 +164,7 @@ JS 层: CallKit.init(config)
 ### App.tsx
 
 ```typescript
-import React, { useEffect, useState } from 'react';
+import React, {useEffect, useState} from 'react';
 import {
   SafeAreaView,
   ScrollView,
@@ -180,7 +180,7 @@ import {
   ChatOptions,
   ChatConnectEventListener,
 } from 'react-native-chat-sdk';
-import CallKit, { CallConfig, addCallEventListener } from './src/callkit';
+import CallKit, {CallConfig, addCallEventListener} from './src/callkit';
 
 const App = () => {
   const [status, setStatus] = useState('未初始化');
@@ -192,13 +192,13 @@ const App = () => {
   const [password, setPassword] = useState('');
   const [calleeId, setCalleeId] = useState('');
 
-  const appKey = 'easemob-demo#support';  // ⚠️ 替换为你的 App Key
+  const appKey = 'easemob-demo#support'; // ⚠️ 替换为你的 App Key
   const chatClient = ChatClient.getInstance();
   const chatManager = chatClient.chatManager;
 
   // 监听通话事件
   useEffect(() => {
-    const unsubscribe = addCallEventListener((event) => {
+    const unsubscribe = addCallEventListener(event => {
       console.log('收到通话事件:', event);
       setStatus(`事件: ${event.type}`);
     });
@@ -220,10 +220,18 @@ const App = () => {
 
       // 添加连接监听
       const listener = {
-        onConnected() { setStatus('IM SDK 已连接'); },
-        onDisconnected() { setStatus('IM SDK 已断开'); },
-        onTokenWillExpire() { setStatus('token 即将过期'); },
-        onTokenDidExpire() { setStatus('token 已过期'); },
+        onConnected() {
+          setStatus('IM SDK 已连接');
+        },
+        onDisconnected() {
+          setStatus('IM SDK 已断开');
+        },
+        onTokenWillExpire() {
+          setStatus('token 即将过期');
+        },
+        onTokenDidExpire() {
+          setStatus('token 已过期');
+        },
       } as ChatConnectEventListener;
 
       chatClient.removeAllConnectionListener();
@@ -318,35 +326,36 @@ export default App;
 **JS 层** (`src/callkit/index.js`):
 
 ```javascript
-import { NativeModules, NativeEventEmitter } from 'react-native';
+import {NativeModules, NativeEventEmitter} from 'react-native';
 
-const { EaseCallKit } = NativeModules;
+const {EaseCallKit} = NativeModules;
 const callKitEmitter = EaseCallKit ? new NativeEventEmitter(EaseCallKit) : null;
 ```
 
 **通信方法**:
 
-| 方法名 | 说明 |
-|--------|------|
-| `initCallKit` | 初始化 CallKit |
-| `startSingleCall` | 发起单人通话 |
-| `startGroupCall` | 发起群组通话 |
-| `answerCall` | 接听通话 |
-| `rejectCall` | 拒绝通话 |
-| `endCall` | 结束通话 |
+| 方法名                | 说明             |
+| --------------------- | ---------------- |
+| `initCallKit`         | 初始化 CallKit   |
+| `startSingleCall`     | 发起单人通话     |
+| `startGroupCall`      | 发起群组通话     |
+| `answerCall`          | 接听通话         |
+| `rejectCall`          | 拒绝通话         |
+| `endCall`             | 结束通话         |
 | `getCurrentCallState` | 获取当前通话状态 |
 
 **事件通信**:
 
-| 事件名 | 说明 |
-|--------|------|
-| `callEvent` | 通话状态变化事件（来电、接通、挂断等）|
+| 事件名      | 说明                                   |
+| ----------- | -------------------------------------- |
+| `callEvent` | 通话状态变化事件（来电、接通、挂断等） |
 
 ---
 
 ### 2. Android 原生实现 (Kotlin)
 
 #### 文件位置
+
 - `android/app/src/main/java/com/easemob/reactnative/callkit/callkit/`
 
 #### 核心类
@@ -390,6 +399,7 @@ fun endCall(promise: Promise) { ... }
 ### 3. iOS 原生实现 (Objective-C)
 
 #### 文件位置
+
 - `ios/RNCallKitBridge/`
 
 #### 核心类
@@ -460,19 +470,23 @@ dispatch_async(dispatch_get_main_queue(), ^{
 简洁的测试界面，包含以下模块：
 
 ### 1. 状态显示
+
 - 显示当前操作状态（初始化、登录、通话等）
 - IM SDK、登录状态、CallKit 初始化状态指示器
 
 ### 2. 初始化区域
+
 - **初始化 IM SDK** 按钮
 - **初始化 CallKit** 按钮（登录后可用）
 
 ### 3. 登录区域
+
 - 用户 ID 输入框
 - 密码输入框（已加密显示）
 - **登录** / **登出** 按钮
 
 ### 4. 通话区域
+
 - 被叫用户 ID 输入框
 - **音频通话** 按钮
 - **视频通话** 按钮
@@ -484,10 +498,10 @@ dispatch_async(dispatch_get_main_queue(), ^{
 ### IM SDK 初始化
 
 ```typescript
-import { ChatClient, ChatOptions } from 'react-native-chat-sdk';
+import {ChatClient, ChatOptions} from 'react-native-chat-sdk';
 
 const options = new ChatOptions({
-  appKey: 'your-app-key',  // 格式: orgName#appName
+  appKey: 'your-app-key', // 格式: orgName#appName
   autoLogin: false,
 });
 await ChatClient.getInstance().init(options);
@@ -509,13 +523,15 @@ await ChatClient.getInstance().logout();
 ### CallKit 初始化
 
 ```typescript
-import CallKit, { CallConfig } from './src/callkit';
+import CallKit, {CallConfig} from './src/callkit';
 
 // 【注意】IM SDK 已在 JS 层初始化，CallKit 初始化不需要 appKey
-await CallKit.init(new CallConfig({
-  ringTimeOut: 30,              // 呼叫超时时间（秒）
-  disableRTCTokenValidation: false,  // 是否禁用 RTC Token 验证
-}));
+await CallKit.init(
+  new CallConfig({
+    ringTimeOut: 30, // 呼叫超时时间（秒）
+    disableRTCTokenValidation: false, // 是否禁用 RTC Token 验证
+  }),
+);
 ```
 
 ### 发起通话
@@ -531,9 +547,9 @@ await CallKit.startVideoCall('calleeId');
 ### 监听通话事件
 
 ```typescript
-import { addCallEventListener } from './src/callkit';
+import {addCallEventListener} from './src/callkit';
 
-const unsubscribe = addCallEventListener((event) => {
+const unsubscribe = addCallEventListener(event => {
   console.log('通话事件:', event.type, event.data);
 });
 
@@ -553,7 +569,7 @@ unsubscribe();
 
 ```gradle
 include ':ease-call-kit'
-project(':ease-call-kit').projectDir = 
+project(':ease-call-kit').projectDir =
     new File('/Users/liupeng/Downloads/callkit/easemob-callkit-android-dev/ease-call-kit')
 ```
 
@@ -576,10 +592,10 @@ callkit_path = '/Users/liupeng/Downloads/callkit/easemob-callkit-iOS-dev'
 
 target 'easemob_reactnative_callkit' do
   config = use_native_modules!
-  
+
   # 本地 CallKit 依赖
   pod 'EaseCallUIKit', :path => callkit_path
-  
+
   # ...其他 Pods 配置
 end
 ```
@@ -640,7 +656,8 @@ yarn start --reset-cache
 
 **现象**: 红白屏报错，提示 appKey 未注册
 
-**原因**: 
+**原因**:
+
 - Android: `MainActivity.kt` 中 `getMainComponentName()` 返回了旧的模块名
 - iOS: `AppDelegate.mm` 中 `self.moduleName` 仍是旧名称
 - Metro 缓存未清理
@@ -721,11 +738,13 @@ yarn ios
 ## 🎯 测试步骤
 
 1. **启动 Metro**
+
    ```bash
    yarn start --reset-cache
    ```
 
 2. **启动应用**
+
    ```bash
    # 新终端
    yarn android
@@ -734,16 +753,19 @@ yarn ios
    ```
 
 3. **初始化**
+
    - 点击 **"初始化 IM SDK"** 按钮
    - 等待显示 "IM SDK 初始化成功"
 
 4. **登录**
+
    - 输入用户 ID
    - 输入密码
    - 点击 **"登录"** 按钮
    - 等待显示 "IM SDK 登录成功"
 
 5. **初始化 CallKit**
+
    - 点击 **"初始化 CallKit"** 按钮
    - 等待显示 "CallKit 初始化成功"
 
@@ -785,8 +807,3 @@ yarn ios
 **适用场景**: 基础 1v1 音视频通话 Demo，可作为完整项目的基础框架
 
 ---
-
-*文档版本: 1.0*
-
-*更新时间: 2026年4月*
-# easemob-reactnative-uikit
