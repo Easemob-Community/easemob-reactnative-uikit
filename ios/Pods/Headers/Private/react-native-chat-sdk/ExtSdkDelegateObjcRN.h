@@ -1,0 +1,1 @@
+../../../../../node_modules/react-native-chat-sdk/modules/objc/rn/ExtSdkDelegateObjcRN.h

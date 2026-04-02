@@ -1,0 +1,124 @@
+#import "EaseCallKitBridge.h"
+
+// 注意：需要先在 Xcode 中配置 EaseCallUIKit 框架
+// 临时使用 NSClassFromString 来避免编译时依赖
+
+@implementation EaseCallKitBridge
+
+RCT_EXPORT_MODULE(EaseCallKit);
+
++ (BOOL)requiresMainQueueSetup {
+    return YES;
+}
+
+- (NSArray<NSString *> *)supportedEvents {
+    return @[@["callEvent"]];
+}
+
+/**
+ * 初始化 CallKit
+ */
+RCT_EXPORT_METHOD(initCallKit:(NSDictionary *)config
+                  resolver:(RCTPromiseResolveBlock)resolve
+                  rejecter:(RCTPromiseRejectBlock)reject) {
+    // 临时实现：返回成功，实际需要在 Xcode 中完成 EaseCallUIKit 集成
+    NSLog(@"[EaseCallKit] initCallKit called - 需要完成原生集成");
+    resolve(@YES);
+}
+
+/**
+ * 发起单人通话
+ */
+RCT_EXPORT_METHOD(startSingleCall:(NSString *)userId
+                  callType:(NSInteger)callType
+                  resolver:(RCTPromiseResolveBlock)resolve
+                  rejecter:(RCTPromiseRejectBlock)reject) {
+    NSLog(@"[EaseCallKit] startSingleCall: %@, type: %ld", userId, (long)callType);
+    resolve(@YES);
+}
+
+/**
+ * 发起群组通话
+ */
+RCT_EXPORT_METHOD(startGroupCall:(NSString *)groupId
+                  inviteMembers:(NSArray *)inviteMembers
+                  resolver:(RCTPromiseResolveBlock)resolve
+                  rejecter:(RCTPromiseRejectBlock)reject) {
+    NSLog(@"[EaseCallKit] startGroupCall: %@", groupId);
+    resolve(@YES);
+}
+
+/**
+ * 结束通话
+ */
+RCT_EXPORT_METHOD(endCall:(RCTPromiseResolveBlock)resolve
+                  rejecter:(RCTPromiseRejectBlock)reject) {
+    NSLog(@"[EaseCallKit] endCall");
+    resolve(@YES);
+}
+
+/**
+ * 接听通话
+ */
+RCT_EXPORT_METHOD(answerCall:(NSString *)callId
+                  resolver:(RCTPromiseResolveBlock)resolve
+                  rejecter:(RCTPromiseRejectBlock)reject) {
+    NSLog(@"[EaseCallKit] answerCall");
+    resolve(@YES);
+}
+
+/**
+ * 拒绝通话
+ */
+RCT_EXPORT_METHOD(rejectCall:(NSString *)callId
+                  reason:(NSString *)reason
+                  resolver:(RCTPromiseResolveBlock)resolve
+                  rejecter:(RCTPromiseRejectBlock)reject) {
+    NSLog(@"[EaseCallKit] rejectCall");
+    resolve(@YES);
+}
+
+/**
+ * 切换摄像头
+ */
+RCT_EXPORT_METHOD(switchCamera:(RCTPromiseResolveBlock)resolve
+                  rejecter:(RCTPromiseRejectBlock)reject) {
+    resolve(@YES);
+}
+
+/**
+ * 开启/关闭视频
+ */
+RCT_EXPORT_METHOD(enableVideo:(BOOL)enable
+                  resolver:(RCTPromiseResolveBlock)resolve
+                  rejecter:(RCTPromiseRejectBlock)reject) {
+    resolve(@YES);
+}
+
+/**
+ * 开启/关闭音频
+ */
+RCT_EXPORT_METHOD(enableAudio:(BOOL)enable
+                  resolver:(RCTPromiseResolveBlock)resolve
+                  rejecter:(RCTPromiseRejectBlock)reject) {
+    resolve(@YES);
+}
+
+/**
+ * 开启/关闭扬声器
+ */
+RCT_EXPORT_METHOD(enableSpeaker:(BOOL)enable
+                  resolver:(RCTPromiseResolveBlock)resolve
+                  rejecter:(RCTPromiseRejectBlock)reject) {
+    resolve(@YES);
+}
+
+/**
+ * 获取当前通话状态
+ */
+RCT_EXPORT_METHOD(getCurrentCallState:(RCTPromiseResolveBlock)resolve
+                  rejecter:(RCTPromiseRejectBlock)reject) {
+    resolve(@(0)); // IDLE
+}
+
+@end

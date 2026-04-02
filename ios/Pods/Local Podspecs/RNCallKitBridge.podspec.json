@@ -1,0 +1,29 @@
+{
+  "name": "RNCallKitBridge",
+  "version": "1.0.0",
+  "summary": "React Native CallKit Bridge",
+  "description": "Bridge for EaseMob CallKit in React Native",
+  "homepage": "https://www.easemob.com",
+  "license": {
+    "type": "MIT"
+  },
+  "authors": {
+    "EaseMob": "support@easemob.com"
+  },
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source": {
+    "path": "."
+  },
+  "source_files": "*.{h,m}",
+  "public_header_files": "*.h",
+  "dependencies": {
+    "React-Core": [],
+    "EaseCallUIKit": []
+  },
+  "frameworks": [
+    "UIKit",
+    "Foundation"
+  ]
+}

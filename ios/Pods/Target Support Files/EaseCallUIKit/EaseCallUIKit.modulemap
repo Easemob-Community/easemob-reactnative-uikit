@@ -1,0 +1,6 @@
+module EaseCallUIKit {
+  umbrella header "EaseCallUIKit-umbrella.h"
+
+  export *
+  module * { export * }
+}

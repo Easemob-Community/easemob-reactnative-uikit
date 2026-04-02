@@ -1,0 +1,21 @@
+/Users/liupeng/Library/Java/JavaVirtualMachines/ms-21.0.8/Contents/Home/bin/java \
+  --class-path \
+  /Users/liupeng/.gradle/caches/modules-2/files-2.1/com.google.prefab/cli/2.1.0/aa32fec809c44fa531f01dcfb739b5b3304d3050/cli-2.1.0-all.jar \
+  com.google.prefab.cli.AppKt \
+  --build-system \
+  cmake \
+  --platform \
+  android \
+  --abi \
+  x86_64 \
+  --os-version \
+  24 \
+  --stl \
+  c++_shared \
+  --ndk-version \
+  26 \
+  --output \
+  /var/folders/cp/vhl890vx24jfxdqd2z73k68m0000gp/T/agp-prefab-staging15623256887158805034/staged-cli-output \
+  /Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/prefab \
+  /Users/liupeng/.gradle/caches/8.10.2/transforms/29c3d96c9dc7a67f62fbcfaad336dc61/transformed/hermes-android-0.76.9-debug/prefab \
+  /Users/liupeng/.gradle/caches/8.10.2/transforms/ecaf85af74491e145fd7c1a1474ff70a/transformed/fbjni-0.6.0/prefab

@@ -1,0 +1,47 @@
+{
+  "name": "EaseCallUIKit",
+  "version": "4.18.1",
+  "summary": "EaseMob CallKit for iOS",
+  "description": "EaseMob CallKit provides audio and video call functionality for iOS applications.",
+  "homepage": "https://www.easemob.com",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "EaseMob": "support@easemob.com"
+  },
+  "source": {
+    "git": "",
+    "tag": "4.18.1"
+  },
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source_files": "Classes/**/*.{h,m,swift}",
+  "resource_bundles": {
+    "EaseCallUIKit": [
+      "Classes/Resources/*.bundle"
+    ]
+  },
+  "static_framework": true,
+  "swift_versions": "5.0",
+  "frameworks": [
+    "UIKit",
+    "Foundation",
+    "Combine",
+    "AudioToolbox",
+    "AVFoundation",
+    "AVKit",
+    "CoreMedia",
+    "CoreVideo",
+    "CoreGraphics"
+  ],
+  "dependencies": {
+    "HyphenateChat": [],
+    "AgoraRtcEngine_iOS/RtcBasic": [
+      ">=4.6.0"
+    ]
+  },
+  "swift_version": "5.0"
+}

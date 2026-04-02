@@ -1,0 +1,6 @@
+module Pods_easemob_reactnative_callkit {
+  umbrella header "Pods-easemob_reactnative_callkit-umbrella.h"
+
+  export *
+  module * { export * }
+}

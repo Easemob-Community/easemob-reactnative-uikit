@@ -1,0 +1,1 @@
+../../../../../build/generated/ios/RNChatSdkSpec/RNChatSdkSpec.h

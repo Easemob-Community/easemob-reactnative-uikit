@@ -1,0 +1,26 @@
+# ninja log v5
+2712	2784	1775099618446125143	/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/build/intermediates/cxx/Debug/361z3c6s/obj/armeabi-v7a/libappmodules.so	ee2d25d2dc0a0eda
+0	2513	1775099618173514878	CMakeFiles/appmodules.dir/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	99a4d77ab341a76d
+1	2513	1775099618171875660	RNChatSdkSpec_autolinked_build/CMakeFiles/react_codegen_RNChatSdkSpec.dir/RNChatSdkSpec-generated.cpp.o	7fb157a853b57eb9
+1	2712	1775099618372049845	CMakeFiles/appmodules.dir/OnLoad.cpp.o	643246086b3feadf
+8	2496	1775099618156075653	RNChatSdkSpec_autolinked_build/CMakeFiles/react_codegen_RNChatSdkSpec.dir/react/renderer/components/RNChatSdkSpec/RNChatSdkSpecJSI-generated.cpp.o	e80da41554c62796
+6	2476	1775099618137517464	RNChatSdkSpec_autolinked_build/CMakeFiles/react_codegen_RNChatSdkSpec.dir/react/renderer/components/RNChatSdkSpec/Props.cpp.o	5cc4736d1ad82407
+4	2469	1775099618128872706	RNChatSdkSpec_autolinked_build/CMakeFiles/react_codegen_RNChatSdkSpec.dir/react/renderer/components/RNChatSdkSpec/ComponentDescriptors.cpp.o	e7de6d93b5fd002e
+1	7	0	/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/.cxx/Debug/361z3c6s/armeabi-v7a/CMakeFiles/cmake.verify_globs	7009dce50f14695f
+9	1956	1775099617598601760	RNChatSdkSpec_autolinked_build/CMakeFiles/react_codegen_RNChatSdkSpec.dir/react/renderer/components/RNChatSdkSpec/States.cpp.o	c61b8c8b335ea17e
+8	2407	1775099618058992807	RNChatSdkSpec_autolinked_build/CMakeFiles/react_codegen_RNChatSdkSpec.dir/react/renderer/components/RNChatSdkSpec/ShadowNodes.cpp.o	2758b9279a8424da
+5	2035	1775099617699192210	RNChatSdkSpec_autolinked_build/CMakeFiles/react_codegen_RNChatSdkSpec.dir/react/renderer/components/RNChatSdkSpec/EventEmitters.cpp.o	386cb1924aba3375
+0	10	0	/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/.cxx/Debug/361z3c6s/armeabi-v7a/CMakeFiles/cmake.verify_globs	7009dce50f14695f
+11	3116	1775100401724712258	RNChatSdkSpec_autolinked_build/CMakeFiles/react_codegen_RNChatSdkSpec.dir/react/renderer/components/RNChatSdkSpec/States.cpp.o	c61b8c8b335ea17e
+5	3648	1775100402234213876	RNChatSdkSpec_autolinked_build/CMakeFiles/react_codegen_RNChatSdkSpec.dir/react/renderer/components/RNChatSdkSpec/EventEmitters.cpp.o	386cb1924aba3375
+6	3858	1775100402459424038	RNChatSdkSpec_autolinked_build/CMakeFiles/react_codegen_RNChatSdkSpec.dir/react/renderer/components/RNChatSdkSpec/ShadowNodes.cpp.o	2758b9279a8424da
+5	3964	1775100402568434285	RNChatSdkSpec_autolinked_build/CMakeFiles/react_codegen_RNChatSdkSpec.dir/react/renderer/components/RNChatSdkSpec/ComponentDescriptors.cpp.o	e7de6d93b5fd002e
+6	4002	1775100402607913678	RNChatSdkSpec_autolinked_build/CMakeFiles/react_codegen_RNChatSdkSpec.dir/react/renderer/components/RNChatSdkSpec/RNChatSdkSpecJSI-generated.cpp.o	e80da41554c62796
+5	4034	1775100402641567911	CMakeFiles/appmodules.dir/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	99a4d77ab341a76d
+5	4042	1775100402647119943	RNChatSdkSpec_autolinked_build/CMakeFiles/react_codegen_RNChatSdkSpec.dir/RNChatSdkSpec-generated.cpp.o	7fb157a853b57eb9
+6	4084	1775100402695430094	RNChatSdkSpec_autolinked_build/CMakeFiles/react_codegen_RNChatSdkSpec.dir/react/renderer/components/RNChatSdkSpec/Props.cpp.o	5cc4736d1ad82407
+5	4222	1775100402827817934	CMakeFiles/appmodules.dir/OnLoad.cpp.o	643246086b3feadf
+4222	4312	1775100402920085169	/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/build/intermediates/cxx/Debug/361z3c6s/obj/armeabi-v7a/libappmodules.so	ee2d25d2dc0a0eda
+0	8	0	/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/.cxx/Debug/361z3c6s/armeabi-v7a/CMakeFiles/cmake.verify_globs	7009dce50f14695f
+0	8	0	/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/.cxx/Debug/361z3c6s/armeabi-v7a/CMakeFiles/cmake.verify_globs	7009dce50f14695f
+0	8	0	/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/.cxx/Debug/361z3c6s/armeabi-v7a/CMakeFiles/cmake.verify_globs	7009dce50f14695f

@@ -1,0 +1,48 @@
+{
+  "buildFiles": [
+    "/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/generated/source/codegen/jni/CMakeLists.txt",
+    "/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native/ReactAndroid/cmake-utils/default-app-setup/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/liupeng/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/.cxx/Debug/361z3c6s/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/liupeng/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/.cxx/Debug/361z3c6s/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "appmodules::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "appmodules",
+      "output": "/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/build/intermediates/cxx/Debug/361z3c6s/obj/x86/libappmodules.so",
+      "runtimeFiles": [
+        "/Users/liupeng/.gradle/caches/8.10.2/transforms/ecaf85af74491e145fd7c1a1474ff70a/transformed/fbjni-0.6.0/prefab/modules/fbjni/libs/android.x86/libfbjni.so",
+        "/Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/prefab/modules/jsi/libs/android.x86/libjsi.so",
+        "/Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/prefab/modules/reactnative/libs/android.x86/libreactnative.so"
+      ]
+    },
+    "react_codegen_RNChatSdkSpec::@46fba581a8722da34b22": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "react_codegen_RNChatSdkSpec"
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/Users/liupeng/Library/Android/sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/Users/liupeng/Library/Android/sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

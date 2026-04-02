@@ -1,0 +1,1 @@
+../../../../../node_modules/react-native-chat-sdk/modules/cpp/common/ExtSdkConfig.h

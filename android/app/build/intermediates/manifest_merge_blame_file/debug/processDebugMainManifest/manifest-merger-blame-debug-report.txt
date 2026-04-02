@@ -1,0 +1,340 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.easemob.reactnative.callkit"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:3:5-67
+11-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:3:22-64
+12    <uses-permission android:name="android.permission.CAMERA" />
+12-->[:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:5-65
+12-->[:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:22-62
+13    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+13-->[:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:5-71
+13-->[:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:22-68
+14    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+14-->[:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:10:5-80
+14-->[:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:10:22-77
+15    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+15-->[:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:5-76
+15-->[:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:22-73
+16    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+16-->[:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:5-79
+16-->[:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:22-76
+17    <uses-permission android:name="android.permission.BLUETOOTH" />
+17-->[:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:13:5-68
+17-->[:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:13:22-65
+18    <!--
+19    This manifest file is used only by Gradle to configure debug-only capabilities
+20    for React Native Apps.
+21    -->
+22    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" /> <!-- android 13+ 通知相关权限 -->
+22-->[com.facebook.react:react-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/AndroidManifest.xml:16:5-78
+22-->[com.facebook.react:react-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/AndroidManifest.xml:16:22-75
+23    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+23-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:14:5-77
+23-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:14:22-74
+24    <uses-permission android:name="android.permission.VIBRATE" /> <!-- 锁屏显示所需权限 -->
+24-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:15:5-66
+24-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:15:22-63
+25    <uses-permission android:name="android.permission.WAKE_LOCK" />
+25-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:18:5-68
+25-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:18:22-65
+26    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+26-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:5-81
+26-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:22-78
+27    <uses-permission android:name="android.permission.DISABLE_KEYGUARD" /> <!-- 前台服务权限，用于后台保持通话状态 -->
+27-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:20:5-75
+27-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:20:22-72
+28    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+28-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:23:5-77
+28-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:23:22-74
+29    <uses-permission
+29-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:24:5-26:38
+30        android:name="android.permission.FOREGROUND_SERVICE_CAMERA"
+30-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:9-68
+31        android:minSdkVersion="34" />
+31-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:9-35
+32    <uses-permission
+32-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:5-29:38
+33        android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"
+33-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:28:9-72
+34        android:minSdkVersion="34" />
+34-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:29:9-35
+35    <uses-permission
+35-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:30:5-32:38
+36        android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+36-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:31:9-76
+37        android:minSdkVersion="34" /> <!-- 标准 telecom ConnectionService 所需权限 -->
+37-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:32:9-35
+38    <uses-permission android:name="android.permission.MANAGE_OWN_CALLS" />
+38-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:35:5-75
+38-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:35:22-72
+39    <uses-permission android:name="android.permission.CALL_PHONE" />
+39-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:36:5-69
+39-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:36:22-66
+40    <uses-permission android:name="android.permission.USE_SIP" />
+40-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:37:5-66
+40-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:37:22-63
+41    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_PHONE_CALL" />
+41-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:39:5-88
+41-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:39:22-85
+42    <uses-permission android:name="android.permission.READ_PHONE_NUMBERS" /> <!-- 对于 Android 12.0 及以上且集成 v4.1.0 以下 SDK 的设备，还需要添加以下权限 -->
+42-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:40:5-77
+42-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:40:22-74
+43    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" /> <!-- 对于 Android 12.0 及以上设备，还需要添加以下权限 -->
+43-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:49:5-76
+43-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:49:22-73
+44    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+44-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:51:5-75
+44-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:51:22-72
+45    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" /> <!-- 声明硬件特性为非必需，以支持没有电话功能的设备 -->
+45-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:52:5-73
+45-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:52:22-70
+46    <uses-feature
+46-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:55:5-57:36
+47        android:name="android.hardware.telephony"
+47-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:56:9-50
+48        android:required="false" />
+48-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:57:9-33
+49    <uses-feature
+49-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:58:5-60:36
+50        android:name="android.hardware.microphone"
+50-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:59:9-51
+51        android:required="false" />
+51-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:60:9-33
+52
+53    <permission
+53-->[androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+54        android:name="com.easemob.reactnative.callkit.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+54-->[androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+55        android:protectionLevel="signature" />
+55-->[androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+56
+57    <uses-permission android:name="com.easemob.reactnative.callkit.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+57-->[androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+57-->[androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+58
+59    <application
+59-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:5:5-25:19
+60        android:name="com.easemob.reactnative.callkit.MainApplication"
+60-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:6:7-38
+61        android:allowBackup="false"
+61-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:10:7-34
+62        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+62-->[androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+63        android:debuggable="true"
+64        android:extractNativeLibs="false"
+65        android:icon="@mipmap/ic_launcher"
+65-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:8:7-41
+66        android:label="@string/app_name"
+66-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:7:7-39
+67        android:roundIcon="@mipmap/ic_launcher_round"
+67-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:9:7-52
+68        android:supportsRtl="true"
+68-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:12:7-33
+69        android:theme="@style/AppTheme"
+69-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:11:7-38
+70        android:usesCleartextTraffic="true" >
+70-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml:6:9-44
+71        <activity
+71-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:13:7-24:18
+72            android:name="com.easemob.reactnative.callkit.MainActivity"
+72-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:14:9-37
+73            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+73-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:16:9-118
+74            android:exported="true"
+74-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:19:9-32
+75            android:label="@string/app_name"
+75-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:15:9-41
+76            android:launchMode="singleTask"
+76-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:17:9-40
+77            android:windowSoftInputMode="adjustResize" >
+77-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:18:9-51
+78            <intent-filter>
+78-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:20:9-23:25
+79                <action android:name="android.intent.action.MAIN" />
+79-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:21:13-65
+79-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:21:21-62
+80
+81                <category android:name="android.intent.category.LAUNCHER" />
+81-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:22:13-73
+81-->/Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:22:23-70
+82            </intent-filter>
+83        </activity>
+84        <activity
+84-->[com.facebook.react:react-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/AndroidManifest.xml:19:9-21:40
+85            android:name="com.facebook.react.devsupport.DevSettingsActivity"
+85-->[com.facebook.react:react-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/AndroidManifest.xml:20:13-77
+86            android:exported="false" />
+86-->[com.facebook.react:react-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/AndroidManifest.xml:21:13-37
+87        <activity
+87-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:63:9-70:36
+88            android:name="com.hyphenate.callkit.ui.SelectGroupMembersActivity"
+88-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:64:13-79
+89            android:configChanges="orientation|keyboardHidden|screenSize"
+89-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:65:13-74
+90            android:exported="false"
+90-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:66:13-37
+91            android:screenOrientation="portrait"
+91-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:67:13-49
+92            android:showWhenLocked="true"
+92-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:68:13-42
+93            android:turnScreenOn="true" /> <!-- 可以在 library 中声明 Activity -->
+93-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:69:13-40
+94        <activity
+94-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:72:9-82:36
+95            android:name="com.hyphenate.callkit.ui.SingleCallActivity"
+95-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:73:13-71
+96            android:configChanges="orientation|keyboardHidden|screenSize"
+96-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:74:13-74
+97            android:excludeFromRecents="true"
+97-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:75:13-46
+98            android:exported="false"
+98-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:76:13-37
+99            android:launchMode="singleTask"
+99-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:77:13-44
+100            android:screenOrientation="portrait"
+100-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:78:13-49
+101            android:showWhenLocked="true"
+101-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:79:13-42
+102            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+102-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:80:13-69
+103            android:turnScreenOn="true" />
+103-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:81:13-40
+104        <activity
+104-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:83:9-93:36
+105            android:name="com.hyphenate.callkit.ui.MultiCallActivity"
+105-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:84:13-70
+106            android:configChanges="orientation|keyboardHidden|screenSize"
+106-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:85:13-74
+107            android:excludeFromRecents="true"
+107-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:86:13-46
+108            android:exported="false"
+108-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:87:13-37
+109            android:launchMode="singleTask"
+109-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:88:13-44
+110            android:screenOrientation="portrait"
+110-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:89:13-49
+111            android:showWhenLocked="true"
+111-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:90:13-42
+112            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+112-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:91:13-69
+113            android:turnScreenOn="true" /> <!-- 通话前台服务，用于在后台保持摄像头和麦克风权限 -->
+113-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:92:13-40
+114        <service
+114-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:95:9-99:79
+115            android:name="com.hyphenate.callkit.service.CallForegroundService"
+115-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:96:13-79
+116            android:enabled="true"
+116-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:97:13-35
+117            android:exported="false"
+117-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:98:13-37
+118            android:foregroundServiceType="camera|microphone|mediaPlayback" /> <!-- 后台服务 -->
+118-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:99:13-76
+119        <service
+119-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:102:9-106:57
+120            android:name="com.hyphenate.callkit.telecom.IncomingCallService"
+120-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:103:13-77
+121            android:enabled="true"
+121-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:104:13-35
+122            android:exported="true"
+122-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:105:13-36
+123            android:foregroundServiceType="phoneCall" /> <!-- ConnectionService 实现 -->
+123-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:106:13-54
+124        <service
+124-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:109:9-116:19
+125            android:name="com.hyphenate.callkit.telecom.VoipConnectionService"
+125-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:110:13-79
+126            android:exported="true"
+126-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:111:13-36
+127            android:permission="android.permission.BIND_CONNECTION_SERVICE" >
+127-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:112:13-76
+128            <intent-filter>
+128-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:113:13-115:29
+129                <action android:name="android.telecom.ConnectionService" />
+129-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:114:17-76
+129-->[:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:114:25-73
+130            </intent-filter>
+131        </service>
+132
+133        <provider
+133-->[androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+134            android:name="androidx.startup.InitializationProvider"
+134-->[androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+135            android:authorities="com.easemob.reactnative.callkit.androidx-startup"
+135-->[androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+136            android:exported="false" >
+136-->[androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+137            <meta-data
+137-->[androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+138                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+138-->[androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+139                android:value="androidx.startup" />
+139-->[androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+140            <meta-data
+140-->[androidx.lifecycle:lifecycle-process:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/ff4a6c19e849fa5953262adf68194011/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:29:13-31:52
+141                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+141-->[androidx.lifecycle:lifecycle-process:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/ff4a6c19e849fa5953262adf68194011/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:30:17-78
+142                android:value="androidx.startup" />
+142-->[androidx.lifecycle:lifecycle-process:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/ff4a6c19e849fa5953262adf68194011/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:31:17-49
+143            <meta-data
+143-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+144                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+144-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+145                android:value="androidx.startup" />
+145-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+146        </provider>
+147
+148        <receiver
+148-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+149            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+149-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+150            android:directBootAware="false"
+150-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+151            android:enabled="true"
+151-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+152            android:exported="true"
+152-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+153            android:permission="android.permission.DUMP" >
+153-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+154            <intent-filter>
+154-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+155                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+155-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+155-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+156            </intent-filter>
+157            <intent-filter>
+157-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+158                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+158-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+158-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+159            </intent-filter>
+160            <intent-filter>
+160-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+161                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+161-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+161-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+162            </intent-filter>
+163            <intent-filter>
+163-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+164                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+164-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+164-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+165            </intent-filter>
+166        </receiver>
+167
+168        <meta-data
+168-->[com.facebook.soloader:soloader:0.12.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/1760fff91b491ca60b8407f0ddf662ae/transformed/soloader-0.12.1/AndroidManifest.xml:12:9-14:37
+169            android:name="com.facebook.soloader.enabled"
+169-->[com.facebook.soloader:soloader:0.12.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/1760fff91b491ca60b8407f0ddf662ae/transformed/soloader-0.12.1/AndroidManifest.xml:13:13-57
+170            android:value="false" />
+170-->[com.facebook.soloader:soloader:0.12.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/1760fff91b491ca60b8407f0ddf662ae/transformed/soloader-0.12.1/AndroidManifest.xml:14:13-34
+171    </application>
+172
+173</manifest>

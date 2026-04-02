@@ -1,0 +1,693 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:1:1-26:12
+MERGED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:1:1-26:12
+INJECTED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml:2:1-9:12
+INJECTED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml:2:1-9:12
+INJECTED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml:2:1-9:12
+MERGED from [:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-15:12
+MERGED from [com.facebook.react:react-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/AndroidManifest.xml:2:1-24:12
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-119:12
+MERGED from [io.coil-kt:coil:2.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/f77f003549a3c72f0112c4844c4a1480/transformed/coil-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-gif:2.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/406c9e5164ca123bc8a6f3c129ea2b26/transformed/coil-gif-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/cf73519a865e56d0e6c415bac0a56322/transformed/coil-base-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/d60780b2bc750e803f61a158f29a139c/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.material:material:1.10.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/4b601ff4c67216a57543eb56655c977a/transformed/material-1.10.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/liupeng/.gradle/caches/8.10.2/transforms/96e8d3b950e6e44fb491922530533531/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/7f0ebb48872d701ed86f0e3306c16b35/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/liupeng/.gradle/caches/8.10.2/transforms/719013c1d7be5df44c11c9f2a174c703/transformed/recyclerview-1.3.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/liupeng/.gradle/caches/8.10.2/transforms/9661ad209566d7c452cf04b3bbe519c4/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/liupeng/.gradle/caches/8.10.2/transforms/40970b7ef22c11f648add46f1b0395db/transformed/fragment-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e3e832389894cad5ef69d8573d4f0e11/transformed/activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/84be4f403688283eba47d320a30c8443/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/6a3116b0543284cb240ff9e9657078ee/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/a21e97a0afc4a1d1240aa8a9b9b33dc8/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/65f0b6c3315fda69eea5e2b39dc4ba8d/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/0ab3a3a977a1fc715c39c60fb466b619/transformed/lifecycle-livedata-core-ktx-2.9.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e61baff71927147611375a7c8ebd6c10/transformed/savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/beb9c42f67badd6ea4369721fdc1ab5b/transformed/lifecycle-livedata-2.9.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/f9c1155de4cf01a13968faa634a5d5eb/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e4f4e63828ff1d157bfaf91789ef50a5/transformed/autofill-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/aa76e034a8dbc8237c918635bbdd27e4/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/4d2739e540c059dd86a52812912e66f2/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/cd47de70716570b484c66f15ef35db01/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.facebook.fresco:fresco:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/ea1b1f3c4dfdf586daeba6c049c22288/transformed/fresco-3.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline-okhttp3:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/5f41095ca98218f3c055294b0394ecef/transformed/imagepipeline-okhttp3-3.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:drawee:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/5fb327bf033076c6b634418c39579168/transformed/drawee-3.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:nativeimagefilters:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/bf19c3219c72e17e4b59fd02692f79f0/transformed/nativeimagefilters-3.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:memory-type-native:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/f53f4dafeddc9e6227bf6fb714e26833/transformed/memory-type-native-3.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:memory-type-java:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/593a92f0ff6aa3d25a1faaa101242174/transformed/memory-type-java-3.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline-native:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/743e7c56e1e071f875338072b264e57c/transformed/imagepipeline-native-3.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:memory-type-ashmem:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/61910c823ba490252b141aaa33584e55/transformed/memory-type-ashmem-3.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/6ab01ac8cec1f3974aebf3d4e799e4a5/transformed/imagepipeline-3.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:nativeimagetranscoder:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/dca694e2c0a58c96e8fa339962aee64b/transformed/nativeimagetranscoder-3.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline-base:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/0aa98fbfbc6afb9e411f3b0700450f38/transformed/imagepipeline-base-3.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:middleware:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e6999470b36bc9bb042e2ff6dcf28a4a/transformed/middleware-3.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:ui-common:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/8e45ba08af76b4fd6c455483ae428bf5/transformed/ui-common-3.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:soloader:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/fb4467028ebc852565bbba38014cb29d/transformed/soloader-3.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:fbcore:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/065b76e09d1fe033bddcd6157d13fc06/transformed/fbcore-3.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/62226645c34ff2ce05a3244fbb6ff3a2/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/fcc6ffaf2de0e5ee2ea99c0a63e75e50/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/6d7c3ca94f7337905dae224ebee855cb/transformed/transition-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/88c23e8fc4bec9869d4bbc0701b7d325/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/64cd878b046ae6b0d03a1c6b87960b3e/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/d5cf47f24a9b2a4119f0a597dca16906/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/629d37df0eb5a42e2292fef521c442f3/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/cd2733e204620918d72493c8f2f75722/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b1dcca9b78043de360f69ad10972ee13/transformed/lifecycle-viewmodel-2.9.1/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/978a5728270d13ba94d0e52767b31c2b/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/dec595e0ccd0e004a663b30cb9e93626/transformed/lifecycle-livedata-core-2.9.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/ff4a6c19e849fa5953262adf68194011/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/fc6802f68a12d683b1c0ceef65840f7e/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b3374e414c01a6b828355b6fa4b75bec/transformed/lifecycle-viewmodel-ktx-2.9.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/6bf3635ca11443585c98d39fbad55ac4/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/4a5addaf6982d1d9f6d3907ee25f2975/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [com.facebook.react:hermes-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/29c3d96c9dc7a67f62fbcfaad336dc61/transformed/hermes-android-0.76.9-debug/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/2574703986412cde6637638bbbe6b402/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/0bbde703579ef0a66215f31ba215e1ba/transformed/tracing-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.databinding:viewbinding:8.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/69d30b76f426072208e0936ffa33c4f6/transformed/viewbinding-8.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/c80d2fa832b5e78e75c47aba4fa06aa2/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/b5223edd566cb59bcd1b91e0605b54bb/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/bb9bcab2c2e708a9f907d6843bbdd035/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/liupeng/.gradle/caches/8.10.2/transforms/1bd0c55b80fa199389bd66c6546e50c0/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/11815b009c663cbb6628c7baa98d744e/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/0645a4c9e7510bac0496b90c8ecd2b31/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/494f75f06b5eb10c44cb5c6f69fec7f9/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/8742cd2ec0f17aa8f8e11bd63bb77a35/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/09ddeaf6b2c67ea4497fa9308d34e94a/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.hyphenate:hyphenate-chat:4.18.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/4fa0a162181fd1daf94dace806485b0f/transformed/hyphenate-chat-4.18.1/AndroidManifest.xml:2:1-12:12
+MERGED from [com.facebook.fbjni:fbjni:0.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/ecaf85af74491e145fd7c1a1474ff70a/transformed/fbjni-0.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.soloader:soloader:0.12.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/1760fff91b491ca60b8407f0ddf662ae/transformed/soloader-0.12.1/AndroidManifest.xml:2:1-17:12
+MERGED from [io.agora.rtc:lite-sdk:4.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/a219d6c00e499051c8e3efcf61d7a0e3/transformed/lite-sdk-4.6.0/AndroidManifest.xml:2:1-9:12
+MERGED from [io.github.scwang90:refresh-layout-kernel:3.0.0-alpha] /Users/liupeng/.gradle/caches/8.10.2/transforms/72423330a4c54a8f974f0da55b4238d2/transformed/refresh-layout-kernel-3.0.0-alpha/AndroidManifest.xml:2:1-9:12
+MERGED from [io.github.scwang90:refresh-header-classics:3.0.0-alpha] /Users/liupeng/.gradle/caches/8.10.2/transforms/a8b952fb066e90cc336a0930614419f1/transformed/refresh-header-classics-3.0.0-alpha/AndroidManifest.xml:2:1-9:12
+MERGED from [io.github.scwang90:refresh-footer-classics:3.0.0-alpha] /Users/liupeng/.gradle/caches/8.10.2/transforms/40e400eb378effa98ff70d3e0d979534/transformed/refresh-footer-classics-3.0.0-alpha/AndroidManifest.xml:2:1-9:12
+MERGED from [io.agora.rtc:lite-rtc-basic:4.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/bcaf0868edb68d893e8ce0afd5655339/transformed/lite-rtc-basic-4.6.0/AndroidManifest.xml:2:1-9:12
+MERGED from [io.agora.rtc:lite-video-codec-dec:4.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/f023172f952f6b76975939dbf1ab86ee/transformed/lite-video-codec-dec-4.6.0/AndroidManifest.xml:2:1-9:12
+MERGED from [io.github.scwang90:refresh-drawable-paint:3.0.0-alpha] /Users/liupeng/.gradle/caches/8.10.2/transforms/ca4e9a7207d9483ad7e5017da179c47a/transformed/refresh-drawable-paint-3.0.0-alpha/AndroidManifest.xml:2:1-9:12
+MERGED from [io.agora.infra:aosl:1.3.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/ca70660c9b79a42d6f297936b877074c/transformed/aosl-1.3.0/AndroidManifest.xml:2:1-9:12
+	package
+		INJECTED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:3:5-67
+MERGED from [:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:7:5-67
+MERGED from [:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:7:5-67
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:5-67
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:5-67
+	android:name
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:3:22-64
+application
+ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:5:5-25:19
+MERGED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:5:5-25:19
+MERGED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:5:5-25:19
+INJECTED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml:5:5-8:50
+MERGED from [com.facebook.react:react-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/AndroidManifest.xml:18:5-22:19
+MERGED from [com.facebook.react:react-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/AndroidManifest.xml:18:5-22:19
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:62:5-117:19
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:62:5-117:19
+MERGED from [com.google.android.material:material:1.10.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/4b601ff4c67216a57543eb56655c977a/transformed/material-1.10.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.10.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/4b601ff4c67216a57543eb56655c977a/transformed/material-1.10.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/liupeng/.gradle/caches/8.10.2/transforms/96e8d3b950e6e44fb491922530533531/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/liupeng/.gradle/caches/8.10.2/transforms/96e8d3b950e6e44fb491922530533531/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/ff4a6c19e849fa5953262adf68194011/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/ff4a6c19e849fa5953262adf68194011/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/4a5addaf6982d1d9f6d3907ee25f2975/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/4a5addaf6982d1d9f6d3907ee25f2975/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/2574703986412cde6637638bbbe6b402/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/2574703986412cde6637638bbbe6b402/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [com.facebook.soloader:soloader:0.12.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/1760fff91b491ca60b8407f0ddf662ae/transformed/soloader-0.12.1/AndroidManifest.xml:11:5-15:19
+MERGED from [com.facebook.soloader:soloader:0.12.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/1760fff91b491ca60b8407f0ddf662ae/transformed/soloader-0.12.1/AndroidManifest.xml:11:5-15:19
+	android:extractNativeLibs
+		INJECTED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:12:7-33
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:12:7-33
+	android:label
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:7:7-39
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:7:7-39
+	tools:ignore
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml:8:9-48
+	android:roundIcon
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:9:7-52
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:9:7-52
+	tools:targetApi
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml:7:9-29
+	android:icon
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:8:7-41
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:8:7-41
+	android:allowBackup
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:10:7-34
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:10:7-34
+	android:theme
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:11:7-38
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:11:7-38
+	android:usesCleartextTraffic
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml:6:9-44
+	android:name
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:6:7-38
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:6:7-38
+activity#com.easemob.reactnative.callkit.MainActivity
+ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:13:7-24:18
+	android:label
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:15:9-41
+	android:launchMode
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:17:9-40
+	android:windowSoftInputMode
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:18:9-51
+	android:exported
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:19:9-32
+	android:configChanges
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:16:9-118
+	android:name
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:14:9-37
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:20:9-23:25
+action#android.intent.action.MAIN
+ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:21:13-65
+	android:name
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:21:21-62
+category#android.intent.category.LAUNCHER
+ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:22:13-73
+	android:name
+		ADDED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/main/AndroidManifest.xml:22:23-70
+uses-sdk
+INJECTED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml
+INJECTED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml
+MERGED from [:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.react:react-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/AndroidManifest.xml:10:5-44
+MERGED from [com.facebook.react:react-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/AndroidManifest.xml:10:5-44
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:6:5-44
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:6:5-44
+MERGED from [io.coil-kt:coil:2.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/f77f003549a3c72f0112c4844c4a1480/transformed/coil-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/f77f003549a3c72f0112c4844c4a1480/transformed/coil-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-gif:2.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/406c9e5164ca123bc8a6f3c129ea2b26/transformed/coil-gif-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-gif:2.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/406c9e5164ca123bc8a6f3c129ea2b26/transformed/coil-gif-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/cf73519a865e56d0e6c415bac0a56322/transformed/coil-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/cf73519a865e56d0e6c415bac0a56322/transformed/coil-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/d60780b2bc750e803f61a158f29a139c/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/d60780b2bc750e803f61a158f29a139c/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.10.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/4b601ff4c67216a57543eb56655c977a/transformed/material-1.10.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.10.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/4b601ff4c67216a57543eb56655c977a/transformed/material-1.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/liupeng/.gradle/caches/8.10.2/transforms/96e8d3b950e6e44fb491922530533531/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/liupeng/.gradle/caches/8.10.2/transforms/96e8d3b950e6e44fb491922530533531/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/7f0ebb48872d701ed86f0e3306c16b35/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/7f0ebb48872d701ed86f0e3306c16b35/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/liupeng/.gradle/caches/8.10.2/transforms/719013c1d7be5df44c11c9f2a174c703/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/liupeng/.gradle/caches/8.10.2/transforms/719013c1d7be5df44c11c9f2a174c703/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/liupeng/.gradle/caches/8.10.2/transforms/9661ad209566d7c452cf04b3bbe519c4/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/liupeng/.gradle/caches/8.10.2/transforms/9661ad209566d7c452cf04b3bbe519c4/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/liupeng/.gradle/caches/8.10.2/transforms/40970b7ef22c11f648add46f1b0395db/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/liupeng/.gradle/caches/8.10.2/transforms/40970b7ef22c11f648add46f1b0395db/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e3e832389894cad5ef69d8573d4f0e11/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e3e832389894cad5ef69d8573d4f0e11/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/84be4f403688283eba47d320a30c8443/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/84be4f403688283eba47d320a30c8443/transformed/emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/6a3116b0543284cb240ff9e9657078ee/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/6a3116b0543284cb240ff9e9657078ee/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/a21e97a0afc4a1d1240aa8a9b9b33dc8/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/a21e97a0afc4a1d1240aa8a9b9b33dc8/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/65f0b6c3315fda69eea5e2b39dc4ba8d/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/65f0b6c3315fda69eea5e2b39dc4ba8d/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/0ab3a3a977a1fc715c39c60fb466b619/transformed/lifecycle-livedata-core-ktx-2.9.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/0ab3a3a977a1fc715c39c60fb466b619/transformed/lifecycle-livedata-core-ktx-2.9.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e61baff71927147611375a7c8ebd6c10/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e61baff71927147611375a7c8ebd6c10/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/beb9c42f67badd6ea4369721fdc1ab5b/transformed/lifecycle-livedata-2.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/beb9c42f67badd6ea4369721fdc1ab5b/transformed/lifecycle-livedata-2.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/f9c1155de4cf01a13968faa634a5d5eb/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/f9c1155de4cf01a13968faa634a5d5eb/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e4f4e63828ff1d157bfaf91789ef50a5/transformed/autofill-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e4f4e63828ff1d157bfaf91789ef50a5/transformed/autofill-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/aa76e034a8dbc8237c918635bbdd27e4/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/aa76e034a8dbc8237c918635bbdd27e4/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/4d2739e540c059dd86a52812912e66f2/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/4d2739e540c059dd86a52812912e66f2/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/cd47de70716570b484c66f15ef35db01/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/cd47de70716570b484c66f15ef35db01/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.facebook.fresco:fresco:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/ea1b1f3c4dfdf586daeba6c049c22288/transformed/fresco-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:fresco:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/ea1b1f3c4dfdf586daeba6c049c22288/transformed/fresco-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-okhttp3:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/5f41095ca98218f3c055294b0394ecef/transformed/imagepipeline-okhttp3-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-okhttp3:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/5f41095ca98218f3c055294b0394ecef/transformed/imagepipeline-okhttp3-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:drawee:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/5fb327bf033076c6b634418c39579168/transformed/drawee-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:drawee:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/5fb327bf033076c6b634418c39579168/transformed/drawee-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagefilters:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/bf19c3219c72e17e4b59fd02692f79f0/transformed/nativeimagefilters-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagefilters:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/bf19c3219c72e17e4b59fd02692f79f0/transformed/nativeimagefilters-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-native:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/f53f4dafeddc9e6227bf6fb714e26833/transformed/memory-type-native-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-native:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/f53f4dafeddc9e6227bf6fb714e26833/transformed/memory-type-native-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-java:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/593a92f0ff6aa3d25a1faaa101242174/transformed/memory-type-java-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-java:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/593a92f0ff6aa3d25a1faaa101242174/transformed/memory-type-java-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-native:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/743e7c56e1e071f875338072b264e57c/transformed/imagepipeline-native-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-native:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/743e7c56e1e071f875338072b264e57c/transformed/imagepipeline-native-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-ashmem:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/61910c823ba490252b141aaa33584e55/transformed/memory-type-ashmem-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-ashmem:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/61910c823ba490252b141aaa33584e55/transformed/memory-type-ashmem-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/6ab01ac8cec1f3974aebf3d4e799e4a5/transformed/imagepipeline-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/6ab01ac8cec1f3974aebf3d4e799e4a5/transformed/imagepipeline-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagetranscoder:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/dca694e2c0a58c96e8fa339962aee64b/transformed/nativeimagetranscoder-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagetranscoder:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/dca694e2c0a58c96e8fa339962aee64b/transformed/nativeimagetranscoder-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-base:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/0aa98fbfbc6afb9e411f3b0700450f38/transformed/imagepipeline-base-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-base:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/0aa98fbfbc6afb9e411f3b0700450f38/transformed/imagepipeline-base-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:middleware:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e6999470b36bc9bb042e2ff6dcf28a4a/transformed/middleware-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:middleware:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e6999470b36bc9bb042e2ff6dcf28a4a/transformed/middleware-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:ui-common:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/8e45ba08af76b4fd6c455483ae428bf5/transformed/ui-common-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:ui-common:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/8e45ba08af76b4fd6c455483ae428bf5/transformed/ui-common-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:soloader:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/fb4467028ebc852565bbba38014cb29d/transformed/soloader-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:soloader:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/fb4467028ebc852565bbba38014cb29d/transformed/soloader-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:fbcore:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/065b76e09d1fe033bddcd6157d13fc06/transformed/fbcore-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:fbcore:3.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/065b76e09d1fe033bddcd6157d13fc06/transformed/fbcore-3.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/62226645c34ff2ce05a3244fbb6ff3a2/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/62226645c34ff2ce05a3244fbb6ff3a2/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/fcc6ffaf2de0e5ee2ea99c0a63e75e50/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/fcc6ffaf2de0e5ee2ea99c0a63e75e50/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/6d7c3ca94f7337905dae224ebee855cb/transformed/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/6d7c3ca94f7337905dae224ebee855cb/transformed/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/88c23e8fc4bec9869d4bbc0701b7d325/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/88c23e8fc4bec9869d4bbc0701b7d325/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/64cd878b046ae6b0d03a1c6b87960b3e/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/64cd878b046ae6b0d03a1c6b87960b3e/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/d5cf47f24a9b2a4119f0a597dca16906/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/d5cf47f24a9b2a4119f0a597dca16906/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/629d37df0eb5a42e2292fef521c442f3/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/629d37df0eb5a42e2292fef521c442f3/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/cd2733e204620918d72493c8f2f75722/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/cd2733e204620918d72493c8f2f75722/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b1dcca9b78043de360f69ad10972ee13/transformed/lifecycle-viewmodel-2.9.1/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b1dcca9b78043de360f69ad10972ee13/transformed/lifecycle-viewmodel-2.9.1/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/978a5728270d13ba94d0e52767b31c2b/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/978a5728270d13ba94d0e52767b31c2b/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/dec595e0ccd0e004a663b30cb9e93626/transformed/lifecycle-livedata-core-2.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/dec595e0ccd0e004a663b30cb9e93626/transformed/lifecycle-livedata-core-2.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/ff4a6c19e849fa5953262adf68194011/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/ff4a6c19e849fa5953262adf68194011/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/fc6802f68a12d683b1c0ceef65840f7e/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/fc6802f68a12d683b1c0ceef65840f7e/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b3374e414c01a6b828355b6fa4b75bec/transformed/lifecycle-viewmodel-ktx-2.9.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b3374e414c01a6b828355b6fa4b75bec/transformed/lifecycle-viewmodel-ktx-2.9.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/6bf3635ca11443585c98d39fbad55ac4/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/6bf3635ca11443585c98d39fbad55ac4/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/4a5addaf6982d1d9f6d3907ee25f2975/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/4a5addaf6982d1d9f6d3907ee25f2975/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [com.facebook.react:hermes-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/29c3d96c9dc7a67f62fbcfaad336dc61/transformed/hermes-android-0.76.9-debug/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.react:hermes-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/29c3d96c9dc7a67f62fbcfaad336dc61/transformed/hermes-android-0.76.9-debug/AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/2574703986412cde6637638bbbe6b402/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/2574703986412cde6637638bbbe6b402/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/0bbde703579ef0a66215f31ba215e1ba/transformed/tracing-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.1.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/0bbde703579ef0a66215f31ba215e1ba/transformed/tracing-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.databinding:viewbinding:8.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/69d30b76f426072208e0936ffa33c4f6/transformed/viewbinding-8.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/69d30b76f426072208e0936ffa33c4f6/transformed/viewbinding-8.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/c80d2fa832b5e78e75c47aba4fa06aa2/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/c80d2fa832b5e78e75c47aba4fa06aa2/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/b5223edd566cb59bcd1b91e0605b54bb/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/b5223edd566cb59bcd1b91e0605b54bb/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/bb9bcab2c2e708a9f907d6843bbdd035/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/bb9bcab2c2e708a9f907d6843bbdd035/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/liupeng/.gradle/caches/8.10.2/transforms/1bd0c55b80fa199389bd66c6546e50c0/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/liupeng/.gradle/caches/8.10.2/transforms/1bd0c55b80fa199389bd66c6546e50c0/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/11815b009c663cbb6628c7baa98d744e/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/11815b009c663cbb6628c7baa98d744e/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/0645a4c9e7510bac0496b90c8ecd2b31/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/0645a4c9e7510bac0496b90c8ecd2b31/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/494f75f06b5eb10c44cb5c6f69fec7f9/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/494f75f06b5eb10c44cb5c6f69fec7f9/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/8742cd2ec0f17aa8f8e11bd63bb77a35/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/8742cd2ec0f17aa8f8e11bd63bb77a35/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/09ddeaf6b2c67ea4497fa9308d34e94a/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/09ddeaf6b2c67ea4497fa9308d34e94a/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [io.hyphenate:hyphenate-chat:4.18.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/4fa0a162181fd1daf94dace806485b0f/transformed/hyphenate-chat-4.18.1/AndroidManifest.xml:8:5-10:39
+MERGED from [io.hyphenate:hyphenate-chat:4.18.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/4fa0a162181fd1daf94dace806485b0f/transformed/hyphenate-chat-4.18.1/AndroidManifest.xml:8:5-10:39
+MERGED from [com.facebook.fbjni:fbjni:0.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/ecaf85af74491e145fd7c1a1474ff70a/transformed/fbjni-0.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fbjni:fbjni:0.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/ecaf85af74491e145fd7c1a1474ff70a/transformed/fbjni-0.6.0/AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.soloader:soloader:0.12.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/1760fff91b491ca60b8407f0ddf662ae/transformed/soloader-0.12.1/AndroidManifest.xml:7:5-9:41
+MERGED from [com.facebook.soloader:soloader:0.12.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/1760fff91b491ca60b8407f0ddf662ae/transformed/soloader-0.12.1/AndroidManifest.xml:7:5-9:41
+MERGED from [io.agora.rtc:lite-sdk:4.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/a219d6c00e499051c8e3efcf61d7a0e3/transformed/lite-sdk-4.6.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.agora.rtc:lite-sdk:4.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/a219d6c00e499051c8e3efcf61d7a0e3/transformed/lite-sdk-4.6.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.github.scwang90:refresh-layout-kernel:3.0.0-alpha] /Users/liupeng/.gradle/caches/8.10.2/transforms/72423330a4c54a8f974f0da55b4238d2/transformed/refresh-layout-kernel-3.0.0-alpha/AndroidManifest.xml:5:5-7:41
+MERGED from [io.github.scwang90:refresh-layout-kernel:3.0.0-alpha] /Users/liupeng/.gradle/caches/8.10.2/transforms/72423330a4c54a8f974f0da55b4238d2/transformed/refresh-layout-kernel-3.0.0-alpha/AndroidManifest.xml:5:5-7:41
+MERGED from [io.github.scwang90:refresh-header-classics:3.0.0-alpha] /Users/liupeng/.gradle/caches/8.10.2/transforms/a8b952fb066e90cc336a0930614419f1/transformed/refresh-header-classics-3.0.0-alpha/AndroidManifest.xml:5:5-7:41
+MERGED from [io.github.scwang90:refresh-header-classics:3.0.0-alpha] /Users/liupeng/.gradle/caches/8.10.2/transforms/a8b952fb066e90cc336a0930614419f1/transformed/refresh-header-classics-3.0.0-alpha/AndroidManifest.xml:5:5-7:41
+MERGED from [io.github.scwang90:refresh-footer-classics:3.0.0-alpha] /Users/liupeng/.gradle/caches/8.10.2/transforms/40e400eb378effa98ff70d3e0d979534/transformed/refresh-footer-classics-3.0.0-alpha/AndroidManifest.xml:5:5-7:41
+MERGED from [io.github.scwang90:refresh-footer-classics:3.0.0-alpha] /Users/liupeng/.gradle/caches/8.10.2/transforms/40e400eb378effa98ff70d3e0d979534/transformed/refresh-footer-classics-3.0.0-alpha/AndroidManifest.xml:5:5-7:41
+MERGED from [io.agora.rtc:lite-rtc-basic:4.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/bcaf0868edb68d893e8ce0afd5655339/transformed/lite-rtc-basic-4.6.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.agora.rtc:lite-rtc-basic:4.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/bcaf0868edb68d893e8ce0afd5655339/transformed/lite-rtc-basic-4.6.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.agora.rtc:lite-video-codec-dec:4.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/f023172f952f6b76975939dbf1ab86ee/transformed/lite-video-codec-dec-4.6.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.agora.rtc:lite-video-codec-dec:4.6.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/f023172f952f6b76975939dbf1ab86ee/transformed/lite-video-codec-dec-4.6.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.github.scwang90:refresh-drawable-paint:3.0.0-alpha] /Users/liupeng/.gradle/caches/8.10.2/transforms/ca4e9a7207d9483ad7e5017da179c47a/transformed/refresh-drawable-paint-3.0.0-alpha/AndroidManifest.xml:5:5-7:41
+MERGED from [io.github.scwang90:refresh-drawable-paint:3.0.0-alpha] /Users/liupeng/.gradle/caches/8.10.2/transforms/ca4e9a7207d9483ad7e5017da179c47a/transformed/refresh-drawable-paint-3.0.0-alpha/AndroidManifest.xml:5:5-7:41
+MERGED from [io.agora.infra:aosl:1.3.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/ca70660c9b79a42d6f297936b877074c/transformed/aosl-1.3.0/AndroidManifest.xml:5:5-7:41
+MERGED from [io.agora.infra:aosl:1.3.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/ca70660c9b79a42d6f297936b877074c/transformed/aosl-1.3.0/AndroidManifest.xml:5:5-7:41
+	android:targetSdkVersion
+		INJECTED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml
+	tools:ignore
+		ADDED from [io.hyphenate:hyphenate-chat:4.18.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/4fa0a162181fd1daf94dace806485b0f/transformed/hyphenate-chat-4.18.1/AndroidManifest.xml:10:9-36
+	android:minSdkVersion
+		INJECTED from /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/app/src/debug/AndroidManifest.xml
+uses-permission#android.permission.CAMERA
+ADDED from [:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:5-65
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:43:5-65
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:43:5-65
+	android:name
+		ADDED from [:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:22-62
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from [:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:5-71
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:38:5-71
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:38:5-71
+	android:name
+		ADDED from [:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:22-68
+uses-permission#android.permission.MODIFY_AUDIO_SETTINGS
+ADDED from [:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:10:5-80
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:44:5-80
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:44:5-80
+	android:name
+		ADDED from [:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:10:22-77
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from [:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:5-76
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:45:5-76
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:45:5-76
+	android:name
+		ADDED from [:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:22-73
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:5-79
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:46:5-79
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:46:5-79
+	android:name
+		ADDED from [:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:22-76
+uses-permission#android.permission.BLUETOOTH
+ADDED from [:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:13:5-68
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:47:5-68
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:47:5-68
+	android:name
+		ADDED from [:react-native-chat-sdk] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/node_modules/react-native-chat-sdk/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:13:22-65
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from [com.facebook.react:react-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/AndroidManifest.xml:16:5-78
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:5-78
+MERGED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:5-78
+	android:name
+		ADDED from [com.facebook.react:react-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/AndroidManifest.xml:16:22-75
+activity#com.facebook.react.devsupport.DevSettingsActivity
+ADDED from [com.facebook.react:react-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/AndroidManifest.xml:19:9-21:40
+	android:exported
+		ADDED from [com.facebook.react:react-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/AndroidManifest.xml:21:13-37
+	android:name
+		ADDED from [com.facebook.react:react-android:0.76.9] /Users/liupeng/.gradle/caches/8.10.2/transforms/5bfdf811371c923347fe339a9da5996d/transformed/react-android-0.76.9-debug/AndroidManifest.xml:20:13-77
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:14:5-77
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:14:22-74
+uses-permission#android.permission.VIBRATE
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:15:5-66
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:15:22-63
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:18:5-68
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:18:22-65
+uses-permission#android.permission.USE_FULL_SCREEN_INTENT
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:5-81
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:22-78
+uses-permission#android.permission.DISABLE_KEYGUARD
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:20:5-75
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:20:22-72
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:23:5-77
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:23:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_CAMERA
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:24:5-26:38
+	android:minSdkVersion
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:9-35
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:9-68
+uses-permission#android.permission.FOREGROUND_SERVICE_MICROPHONE
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:5-29:38
+	android:minSdkVersion
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:29:9-35
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:28:9-72
+uses-permission#android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:30:5-32:38
+	android:minSdkVersion
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:32:9-35
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:31:9-76
+uses-permission#android.permission.MANAGE_OWN_CALLS
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:35:5-75
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:35:22-72
+uses-permission#android.permission.CALL_PHONE
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:36:5-69
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:36:22-66
+uses-permission#android.permission.USE_SIP
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:37:5-66
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:37:22-63
+uses-permission#android.permission.FOREGROUND_SERVICE_PHONE_CALL
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:39:5-88
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:39:22-85
+uses-permission#android.permission.READ_PHONE_NUMBERS
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:40:5-77
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:40:22-74
+uses-permission#android.permission.BLUETOOTH_CONNECT
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:49:5-76
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:49:22-73
+uses-permission#android.permission.READ_PHONE_STATE
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:51:5-75
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:51:22-72
+uses-permission#android.permission.BLUETOOTH_SCAN
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:52:5-73
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:52:22-70
+uses-feature#android.hardware.telephony
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:55:5-57:36
+	android:required
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:57:9-33
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:56:9-50
+uses-feature#android.hardware.microphone
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:58:5-60:36
+	android:required
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:60:9-33
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:59:9-51
+activity#com.hyphenate.callkit.ui.SelectGroupMembersActivity
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:63:9-70:36
+	android:screenOrientation
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:67:13-49
+	android:turnScreenOn
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:69:13-40
+	android:showWhenLocked
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:68:13-42
+	android:exported
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:66:13-37
+	android:configChanges
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:65:13-74
+	tools:targetApi
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:70:13-33
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:64:13-79
+activity#com.hyphenate.callkit.ui.SingleCallActivity
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:72:9-82:36
+	android:screenOrientation
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:78:13-49
+	android:turnScreenOn
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:81:13-40
+	android:excludeFromRecents
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:75:13-46
+	android:showWhenLocked
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:79:13-42
+	android:launchMode
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:77:13-44
+	android:exported
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:76:13-37
+	android:configChanges
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:74:13-74
+	tools:targetApi
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:82:13-33
+	android:theme
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:80:13-69
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:73:13-71
+activity#com.hyphenate.callkit.ui.MultiCallActivity
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:83:9-93:36
+	android:screenOrientation
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:89:13-49
+	android:turnScreenOn
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:92:13-40
+	android:excludeFromRecents
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:86:13-46
+	android:showWhenLocked
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:90:13-42
+	android:launchMode
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:88:13-44
+	android:exported
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:87:13-37
+	android:configChanges
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:85:13-74
+	tools:targetApi
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:93:13-33
+	android:theme
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:91:13-69
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:84:13-70
+service#com.hyphenate.callkit.service.CallForegroundService
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:95:9-99:79
+	android:enabled
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:97:13-35
+	android:exported
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:98:13-37
+	android:foregroundServiceType
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:99:13-76
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:96:13-79
+service#com.hyphenate.callkit.telecom.IncomingCallService
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:102:9-106:57
+	android:enabled
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:104:13-35
+	android:exported
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:105:13-36
+	android:foregroundServiceType
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:106:13-54
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:103:13-77
+service#com.hyphenate.callkit.telecom.VoipConnectionService
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:109:9-116:19
+	android:exported
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:111:13-36
+	android:permission
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:112:13-76
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:110:13-79
+intent-filter#action:name:android.telecom.ConnectionService
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:113:13-115:29
+action#android.telecom.ConnectionService
+ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:114:17-76
+	android:name
+		ADDED from [:ease-call-kit] /Users/liupeng/Downloads/easemob/easemob-reactnative-callkit/android/ease-call-kit/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:114:25-73
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/ff4a6c19e849fa5953262adf68194011/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/ff4a6c19e849fa5953262adf68194011/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/2574703986412cde6637638bbbe6b402/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/2574703986412cde6637638bbbe6b402/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/e834866efe214a97bb39faec3b871d7f/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.easemob.reactnative.callkit.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.easemob.reactnative.callkit.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/b01af588ff10b5e47cc11ed3dc662c63/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/ff4a6c19e849fa5953262adf68194011/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/ff4a6c19e849fa5953262adf68194011/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/ff4a6c19e849fa5953262adf68194011/transformed/lifecycle-process-2.9.1/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/liupeng/.gradle/caches/8.10.2/transforms/56d634318cdafecae0a910299631b701/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+meta-data#com.facebook.soloader.enabled
+ADDED from [com.facebook.soloader:soloader:0.12.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/1760fff91b491ca60b8407f0ddf662ae/transformed/soloader-0.12.1/AndroidManifest.xml:12:9-14:37
+	android:value
+		ADDED from [com.facebook.soloader:soloader:0.12.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/1760fff91b491ca60b8407f0ddf662ae/transformed/soloader-0.12.1/AndroidManifest.xml:14:13-34
+	android:name
+		ADDED from [com.facebook.soloader:soloader:0.12.1] /Users/liupeng/.gradle/caches/8.10.2/transforms/1760fff91b491ca60b8407f0ddf662ae/transformed/soloader-0.12.1/AndroidManifest.xml:13:13-57
